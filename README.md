@@ -6,12 +6,20 @@
   <br /><br />
 
   <a href="https://amsenterprise.com.br/qgmultiverso/">
-    <img src="https://img.shields.io/badge/QG_Multiverso-Portal_Oficial-0F172A?style=for-the-badge&logo=googlechrome&logoColor=F59E0B" alt="Portal Oficial QG Multiverso" />
+    <img src="https://img.shields.io/badge/QG_Multiverso-Hub_Oficial-0F172A?style=for-the-badge&logo=googlechrome&logoColor=F59E0B" alt="QG Multiverso" />
+  </a>
+  <a href="https://amsenterprise.com.br/">
+    <img src="https://img.shields.io/badge/AMS_Enterprise-Portal-1E293B?style=for-the-badge&logo=globe&logoColor=F59E0B" alt="Portal AMS Enterprise" />
+  </a>
+  <a href="https://baixagit.com.br/categorias.html">
+    <img src="https://img.shields.io/badge/BaixaGit-Plataforma-0F172A?style=for-the-badge&logo=git&logoColor=F97316" alt="BaixaGit" />
+  </a>
+  <a href="https://gameclubams.com.br/">
+    <img src="https://img.shields.io/badge/GameClub_AMS-Portal-1E293B?style=for-the-badge&logo=gamepad&logoColor=F59E0B" alt="GameClub AMS" />
   </a>
   <a href="mailto:amsholding.enterprise@gmail.com">
-    <img src="https://img.shields.io/badge/Contato_Corporativo-Email-D97706?style=for-the-badge&logo=gmail&logoColor=FFFFFF" alt="E-mail Corporativo" />
+    <img src="https://img.shields.io/badge/Contato-Email-D97706?style=for-the-badge&logo=gmail&logoColor=FFFFFF" alt="E-mail Corporativo" />
   </a>
-  <img src="https://img.shields.io/badge/Sede-S%C3%A3o_Paulo%2C_BR-1E293B?style=for-the-badge&logo=googlemaps&logoColor=F59E0B" alt="São Paulo, Brasil" />
 </div>
 
 ---
@@ -24,13 +32,14 @@ Nossa engenharia é guiada pela disciplina **AMS 5S** — foco em código limpo,
 
 ---
 
-### Ecossistema & Iniciativas
+### Ecossistema & Domínios Oficiais
 
-| Projeto | Descrição | Acesso |
+| Projeto | Descrição | Acesso Direto |
 | :--- | :--- | :--- |
-| **QG Multiverso — Portal AMS** | Hub institucional, governança modular e vitrine oficial do ecossistema AMS Holding Enterprise™. | [amsenterprise.com.br/qgmultiverso](https://amsenterprise.com.br/qgmultiverso/) |
-| **BaixaGit** | Plataforma proprietária de automação, download e conversão de repositórios e mídias (Python, PySide6 & VPS). | Ecossistema AMS |
-| **Automação & IA Corporativa** | Orquestração de agentes, integração de sistemas e otimização de fluxos operacionais sob medida. | Consultoria AMS |
+| **QG Multiverso** | Central executiva, hub de projetos e ecossistema digital da AMS Holding Enterprise™. | [amsenterprise.com.br/qgmultiverso](https://amsenterprise.com.br/qgmultiverso/) |
+| **Portal AMS Holding Enterprise™** | Portal institucional, governança modular, consultoria de tecnologia e soluções corporativas. | [amsenterprise.com.br](https://amsenterprise.com.br/) |
+| **BaixaGit** | Plataforma proprietária de download, automação e conversão de repositórios e mídias. | [baixagit.com.br](https://baixagit.com.br/categorias.html) |
+| **GameClub AMS** | Portal dedicado a games, entretenimento digital e comunidade sob gestão da AMS Holding. | [gameclubams.com.br](https://gameclubams.com.br/) |
 
 ---
 
